@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mon Site Produits</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <i class="fa fa-bars"></i>
+      </div>
+      <div class="logo"><img src="img/logo.jpg" alt="شعار الموقع" /></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">الصفحة الرئيسية</a></li>
+        <li><a href="#notre-service">خدمتنا</a></li>
+        <li><a href="#produits">منتجاتنا</a></li>
+        <li><a href="#informatios">معلومات</a></li>
+        <li><a href="#contact">اتصل بنا</a></li>
+      </ul>
+    </nav>
+
+    <!-- Section Home -->
+    <section id="home" class="hero">
+      <h1></h1>
+    </section>
+    <section class="tuile-sale" id="notre-service">
+      <h2 class="tuile-sale__title">
+        🔴 📢 قرميد تقليدي للبيع في آسفي – جودة ومتانة 🧱
+      </h2>
+      <p class="tuile-sale__question">هل تبني أو تصلّح السطح؟</p>
+      <p class="tuile-sale__location">
+        📍 نحن نوفر لك قرميد تقليدي مغربي عالي الجودة بمدينة آسفي:
+      </p>
+      <ul class="tuile-sale__features">
+        <li>🧱 مصنوع من الطين الطبيعي</li>
+        <li>🎨 متوفر بجميع الألوان والقياسات</li>
+        <li>☀ مقاوم لأشعة الشمس</li>
+        <li>🌧 يتحمل الأمطار والرطوبة</li>
+        <li>🏡 يعطي لمنزلك مظهراً أصيلاً وجميلاً</li>
+      </ul>
+      <div class="tuile-sale__extra">
+        <p>متوفر بكميات كبيرة</p>
+        <p>جودة عالية ومضمونة</p>
+        <p>توصيل داخل المغرب وخارجه</p>
+        <p>أثمنة مناسبة لجميع الميزانيات</p>
+        <p class="tuile-sale__contact">📞 للطلب والاستفسار:</p>
+        <p>📱 0668100934</p>
+        <p>📱 0604813410</p>
+      </div>
+    </section>
+
+    <!-- Section Produits -->
+    <section id="produits" class="produits">
+      <h2>منتجاتنا</h2>
+      <div class="produit-list">
+        <div class="produit-card">
+          <img src="imgs/ciel.jpg" alt="" />
+          <h3>قرميد لون السماء</h3>
+          <p>
+            قرميد لون السماء يمنح الأسطح مظهراً هادئاً وجميلاً، ويضفي على المنزل
+            طابعاً مميزاً وراقياً. يتميز بالقوة والمتانة ومقاومته للعوامل الجوية
+            المختلفة.
+          </p>
+        </div>
+        <div class="produit-card">
+          <img src="imgs/khder.jpg" alt="" />
+          <h3>قرميد اللون الأخضر</h3>
+          <p>
+            قرميد اللون الأخضر يضفي لمسة طبيعية ومنعشة على الأسطح، ويُبرز جمال
+            البيئة المحيطة. يتمتع بالقوة والمتانة، كما يساعد في خلق أجواء هادئة
+            وصحية داخل المنازل والمباني.
+          </p>
+        </div>
+        <div class="produit-card">
+          <img src="imgs/marron.jpg" alt="" />
+          <h3>قرميد اللون البني</h3>
+          <p>
+            قرميد اللون البني يمنح الأسطح مظهراً دافئاً وطبيعياً يعكس ألوان
+            الأرض والخشب. يتميز بالقوة والمتانة، ويُناسب التصاميم الكلاسيكية
+            والعصرية على حد سواء، مما يضفي على المبنى طابعاً رصيناً وأنيقاً.
+          </p>
+        </div>
+        <div class="produit-card">
+          <img src="imgs/miel.jpg" alt="" />
+          <h3>قرميد بلون العسل</h3>
+          <p>
+            قرميد بلون العسل يضفي دفء وأناقة على الأسطح، بلونه الذهبي الهادئ
+            الذي يبرز جمال التصميمات المختلفة. يتميز بالقوة والمتانة، ويخلق
+            أجواءً مريحة ومضيئة تناسب المنازل العصرية والكلاسيكية.
+          </p>
+        </div>
+        <div class="produit-card">
+          <img src="imgs/noir.jpg" alt="" />
+          <h3>قرميد اللون الأسود</h3>
+          <p>
+            قرميد اللون الأسود يمنح الأسطح مظهراً عصرياً وأنيقاً، يضيف عمقاً
+            وصرامة للتصميمات المعمارية. يتميز بالقوة والمتانة، كما يتناسب مع
+            مختلف الأنماط ليبرز جمال التفاصيل ويخلق تبايناً جذاباً في المساحات.
+          </p>
+        </div>
+        <div class="produit-card">
+          <img src="imgs/vert-fancé.jpg" alt="" />
+          <h3>القرميد الأخضر الداكن</h3>
+          <p>
+            القرميد الأخضر الداكن يضفي على الأسطح لمسة من الفخامة والهدوء، بلونه
+            العميق الذي يرمز إلى الطبيعة والسكينة. يتميز بالمتانة والقدرة على
+            تحمل الظروف الجوية، ويُستخدم لإضافة توازن وأناقة في التصاميم
+            الداخلية والخارجية.
+          </p>
+        </div>
+        <div class="produit-card">
+          <img src="imgs/violet.jpg" alt="" />
+          <h3>قرميد اللون الأرجواني</h3>
+          <p>
+            قرميد اللون الأرجواني يمنح الأسطح لمسة فريدة وجذابة، بلونه الملكي
+            الذي يرمز إلى الفخامة والتميز. يتميز بالقوة والمتانة، ويُستخدم
+            لإضافة طابع مبدع وعصري يبرز جمال المكان ويضفي عليه شخصية خاصة.
+          </p>
+        </div>
+        <div class="produit-card">
+          <img src="imgs/rien.jpg" alt="" />
+          <h3>قرميد بلا لون</h3>
+          <p>
+            القرميد عديم اللون يتميز ببساطته وشفافيته، مما يجعله خيارًا مثاليًا
+            للتصاميم العصرية والنظيفة. يضفي إحساسًا بالاتساع والنقاء على الأسطح،
+            كما يسمح بدمج الألوان والمواد الأخرى بسهولة ليبرز جمال المكان بأناقة
+            وهدوء.
+          </p>
+        </div>
+        <section class="responsive-gallery">
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img
+                src="img/im14.jpg"
+                alt="صورة المنتج 1"
+                onclick="openImage(this.src)"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="img/im16.jpg"
+                alt="صورة المنتج 3"
+                onclick="openImage(this.src)"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="img/im17.jpg"
+                alt="صورة المنتج 4"
+                onclick="openImage(this.src)"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="img/im18.jpg"
+                alt="صورة المنتج 5"
+                onclick="openImage(this.src)"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="img/im19.jpg"
+                alt="صورة المنتج 5"
+                onclick="openImage(this.src)"
+              />
+            </div>
+            <div class="gallery-item">
+              <img
+                src="img/karmoud3.jpg"
+                alt="صورة المنتج 5"
+                onclick="openImage(this.src)"
+              />
+            </div>
+          </div>
+        </section>
+        <!-- Lightbox overlay -->
+        <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+          <img id="lightbox-img" src="" alt="صورة مكبرة" />
+        </div>
+
+        <div class="produit-card">
+          <h3>نحن نوفر جميع الأنواع والأشكال الأخرى من القرميد</h3>
+          <p>
+            نحن نوفر مجموعة واسعة من القرميد بجميع الألوان والأشكال لتلبية جميع
+            احتياجات مشاريعكم. سواء كنتم تبحثون عن قرميد تقليدي أو مودرن، بألوان
+            دافئة أو باردة، وبأحجام وأشكال متنوعة، ستجدون عندنا الجودة والمتانة
+            التي تضمن استمرارية وجمال الأسطح. نحرص على توفير منتجات تناسب جميع
+            الأذواق والتصاميم لتخلق لكم مساحات فريدة ومميزة.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <h2 class="gallery-section__title">منتجات على أرض الواقع</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img
+            src="img/im1.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/karmoud3.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im3.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im4.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im5.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im6.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im7.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im8.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im9.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im10.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im11.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im12.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im13.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+        <div class="gallery-item">
+          <img
+            src="img/im14.jpg"
+            alt="صورة المنتج"
+            onclick="openImage(this.src)"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- overlay -->
+    <div id="image-popup" class="popup" onclick="closeImage()">
+      <span class="close">&times;</span>
+      <img id="popup-img" src="" alt="صورة مكبرة" />
+    </div>
+
+    <section class="info" id="informatios">
+      <div>
+        <h3>قرميد السقف</h3>
+        <div>
+          <img src="img/im3.jpg" alt="" />
+          <p>
+            يستخدم قرميد السقف بشكل أساسي لمنع تسرب ماء الأمطار إلى المنازل، وهو
+            مصنوع من المواد المتاحة محليًا مثل الطين المحروق أو الأردواز. كما
+            يتم استخدام مواد حديثة مثل الخرسانة ولدائن البلاستيك ويحتوي بعض
+            القرميد على طبقة مصقولة مقاومة للماء. يتم تثبيت «قرميدات السقف»
+            بمواد لاصقة أو خلطة أسمنتية أو مسامير. يتم وضع القرميد عادة في صفوف
+            متوازية، بحيث يتداخل كل صف مع الصف الذي أسفله لاستبعاد تسرب مياه
+            الأمطار ولتغطية المسامير التي تثبت الصف أدناه. هناك أيضا قرميد السقف
+            للمناطق الخاصة، وخاصة عندما تلتقي المستويات المختلفة للأسطح.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="info">
+      <div>
+        <h3>الأشكال</h3>
+        <div>
+          <img src="img/im8.jpg" alt="" />
+          <p>
+            يستخدم قرميد السقف بشكل أساسي لمنع تسرب ماء الأمطار إلى المنازل،لقد
+            تطور عدد كبير من أشكال قرميد السقف. وتشمل هذه: القرميد المسطح - وهو
+            أبسط الأنواع، والتي توضع في صفوف متداخلة. مثال على ذلك هو قرميد «ذيل
+            السمور»، وهو شائع الاستخدام في جنوب ألمانيا. عادة ما تكون قرميد
+            السقف المسطح مصنوعًا من الصلصال، ولكنه قد يكون مصنوعًا أيضًا من
+            الحجر أو الخشب أو البلاستيك أو الخرسانة أو الخلايا الشمسية. Imbrex
+            وtegula - نمط روماني قديم من القرميد المنحني والمسطح الذي يُشكل
+            قنوات للمطر على السطح. القرميد الروماني - مسطح في المنتصف، مع منحنى
+            مقعر في أحد الطرفين ومنحنى محدب في الطرف الآخر، للسماح بالتشابك.
+            Pantiles - مع شكل جانبي على شكل حرف S، مما يسمح للقرميد المجاور
+            بالتشابك. ينتج عن ذلك نمط منقوش يشبه الحقل بعد الحرث. مثال على ذلك
+            القرميد «الروماني المزدوج»، الذي يعود إلى أواخر القرن التاسع عشر في
+            إنجلترا والولايات المتحدة. قرميدات Monk وNun ، وتسمى أيضًا قرميدات
+            برميلية - وهي شبه أسطوانية موضوعة في أعمدة متناوبة من قرميدات محدبة
+            ومقعرة. يتم صنعها في الأصل عن طريق تشكيل طين حول سطح منحني. اليوم
+            يتم إنتاج قرميدات البرميل بكميات كبيرة من الطين أو المعدن أو
+            الخرسانة أو البلاستيك. قرميد السقف المتشابك - يشبه Pantiles مع القفل
+            الجانبي والسفلي لتحسين الحماية من الماء والرياح. Antefixes - الكتل
+            العمودية التي تنهي قرميد التغطية لسقف من القرميد.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="info2">
+      <h2>أنواع القرميد</h2>
+      <p>
+        1. <strong>القرميد الطيني:</strong> أكثر أنواع القرميد شيوعًا، يصنع من
+        الطين المحروق، ويتوفر بألوان وأشكال مختلفة.
+      </p>
+      <p>
+        2. <strong>القرميد الخرساني:</strong> مصنوع من الخرسانة، وهو أكثر صلابة
+        وأثقل وزنًا من القرميد الطيني.
+      </p>
+      <p>
+        3. <strong>القرميد المعدني:</strong> مصنوع من المعادن مثل الصلب أو
+        الألمنيوم، ويتميز بخفة وزنه ومقاومته للصدأ.
+      </p>
+      <p>
+        4. <strong>القرميد الزجاجي أو البلاستيكي:</strong> أقل شيوعًا، يستخدم في
+        تطبيقات خاصة أو زخرفية.
+      </p>
+
+      <h2>فوائد استخدام القرميد</h2>
+      <p>
+        - <strong>العزل الحراري:</strong> يساعد على حماية المبنى من حرارة الشمس
+        أو برودة الجو.
+      </p>
+      <p>
+        - <strong>التحمل:</strong> مقاوم للعوامل الجوية مثل المطر، الثلج،
+        والرياح.
+      </p>
+      <p>
+        - <strong>الجمالية:</strong> يضيف مظهرًا جماليًا للمبنى بألوانه وأشكاله
+        المتنوعة.
+      </p>
+      <p>
+        - <strong>الصيانة:</strong> يحتاج إلى صيانة بسيطة نسبيًا مقارنة بمواد
+        التغطية الأخرى.
+      </p>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+      <h2>تواصل معنا عبر واتساب</h2>
+      <form onsubmit="sendToWhatsApp(event)" class="contact-form">
+        <input type="text" id="nom" placeholder="الاسم ديالك" required />
+        <input type="email" id="email" placeholder="الإيميل ديالك" required />
+        <textarea id="message" placeholder="رسالتك..." required></textarea>
+        <button type="submit">إرسال عبر واتساب</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2025 قرميد آسفي - جميع الحقوق محفوظة | Tous droits réservés</p>
+      <div class="contact-icons">
+        <p>
+          <i class="fas fa-phone"></i>
+          <a href="tel:+0668100934">0668100934</a>
+        </p>
+        <p>
+          <i class="fas fa-phone"></i>
+          <a href="tel:+0604813410">0604813410</a>
+        </p>
+
+        <p>
+          <i class="fas fa-envelope"></i>
+          <a href="mailto:ssnbouzid@gmail.com">ssnbouzid@gmail.com</a>
+        </p>
+
+        <p>
+          <i class="fab fa-whatsapp"></i>
+          <a
+            href="https://wa.me/0604813410"
+            target="_blank"
+            rel="noopener noreferrer"
+            >0604813410</a
+          >
+        </p>
+        <p>
+          <i class="fab fa-whatsapp"></i>
+          <a
+            href="https://wa.me/0668100934"
+            target="_blank"
+            rel="noopener noreferrer"
+            >0668100934</a
+          >
+        </p>
+
+        <p>
+          <i class="fas fa-map-marker-alt"></i>
+          <a
+            href="https://www.google.com/maps/place/Poterie+Atabia+Safi/@32.3233726,-11.5590325,8z/data=!4m10!1m2!2m1!1z2KjZiti5INis2YXZiti5INij2YbZiNin2Lkg2KfZhNmC2LHZhdmK2K8g2KfZhNiq2YLZhNmK2K_ZiiDYqNmF2K_ZitmG2Kkg2KLYs9mB2Yog4oCTINin2YTZhdi62LHYqCBWZW50ZSBkZSB0b3VzIHR5cGVzIGRlIHR1aWxlcyB0cmFkaXRpb25uZWxsZXMgw6AgU2FmaSDigJMgTWFyb2MgU2FsZSBvZiBhbGwgdHlwZXMgb2YgdHJhZGl0aW9uYWwgcm9vZiB0aWxlcyBpbsKgU2FmacKg4oCTwqBNb3JvY2Nv!3m6!1s0xdac213015335df7:0xbddaa3b08fabbf59!8m2!3d32.3233726!4d-9.2519036!15sCuQB2KjZiti5INis2YXZiti5INij2YbZiNin2Lkg2KfZhNmC2LHZhdmK2K8g2KfZhNiq2YLZhNmK2K_ZiiDYqNmF2K_ZitmG2Kkg2KLYs9mB2Yog4oCTINin2YTZhdi62LHYqCBWZW50ZSBkZSB0b3VzIHR5cGVzIGRlIHR1aWxlcyB0cmFkaXRpb25uZWxsZXMgw6AgU2FmaSDigJMgTWFyb2MgU2FsZSBvZiBhbGwgdHlwZXMgb2YgdHJhZGl0aW9uYWwgcm9vZiB0aWxlcyBpbsKgU2FmacKg4oCTwqBNb3JvY2NvkgEUcG90dGVyeV9tYW51ZmFjdHVyZXLgAQA!16s%2Fg%2F11q22w_88q?entry=ttu&g_ep=EgoyMDI1MDczMC4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            مدينة آسفي، المغرب
+          </a>
+        </p>
+
+        <p>
+          <i class="fab fa-facebook"></i>
+          <a
+            href="https://www.facebook.com/share/1GVqeNqo93/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >صفحتنا على فيسبوك</a
+          >
+        </p>
+
+        <p>
+          <i class="fab fa-instagram"></i>
+          <a
+            href="https://www.instagram.com/safituiles/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >تابعنا على إنستغرام</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <!-- زر يطلع لفوق -->
+    <button id="btnTop" title="Remonter">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+    <div class="floating-buttons">
+      <a
+        href="https://wa.me/0604813410"
+        target="_blank"
+        class="float-whatsapp"
+        title="راسلنا على واتساب"
+      >
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+      <a href="tel:0668100934" class="float-phone" title="اتصل بنا">
+        <i class="fa-solid fa-phone"></i>
+      </a>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
